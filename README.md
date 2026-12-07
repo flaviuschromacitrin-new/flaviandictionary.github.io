@@ -1,6 +1,6 @@
 # Flavian Dictionary  | 仸剌词典
 A native TTS software for multiple languages. English and French finished, Cantonese, German, etc in-progress
-<img width="926" height="585" alt="Screenshot 2026-10-22 at 18 50 43" src="images/tpot renders20.png" />
+<img width="926" height="585" alt="If this image isn't loading properly, maybe your WiFi is the problem." src="images/tpot renders0020.png" />
 Link no link sorry!
 
 German improved loanword support
