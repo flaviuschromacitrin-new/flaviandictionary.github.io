@@ -1,3 +1,4 @@
+hersant               HURSUHNT
 hersch                HURSH
 herschel              HURSHUHL
 herschel's            HURSHUHLZ
@@ -49997,4 +49998,3 @@ shaded                SHAYDID
 shadegg               SHADEG
 shadel                SHADUHL
 shader                SHAYDUR
-shades                SHAYDZ
