@@ -1,7 +1,7 @@
-# marcoT0425.github.io
+# Flavian Dictionary  | 仸剌词典
 A native TTS software for multiple languages. English and French finished, Cantonese, German, etc in-progress
-
-Link https://marcot0425.github.io/
+<img width="926" height="585" alt="Screenshot 2026-10-22 at 18 50 43" src="https://github.com/images/tpot renders20.png" />
+Link no link sorry!
 
 German improved loanword support
 
