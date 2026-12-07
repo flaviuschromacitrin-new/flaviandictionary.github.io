@@ -10184,6 +10184,7 @@ bezdek                BEZDIK
 bezek                 BEZEK
 bezner                BEZNUR
 bezold                BEZOHLD
+bfdi                  BEEEFDEEEYE  |  beefeedye
 bhagwan               BAAGWAAN
 bhakta                BAAKTUH
 bhangra               BAANGGRUH
@@ -49997,4 +49998,3 @@ herron                HAIRUHN
 herronimo             HUHRAANUHMOH
 herronimo's           HUHRAANUHMOHZ
 hers                  hurz  |  HURZ
-hersant               HURSUHNT
