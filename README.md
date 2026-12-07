@@ -1,6 +1,7 @@
 # Flavian Dictionary  | 仸剌词典
 A native TTS software for multiple languages. English and French finished, Cantonese, German, etc in-progress
-<img alt="If this image isn't loading properly, maybe your WiFi is the problem." src="images/tpot renders0020.png" />
+<img width="183" height="178" alt="If this image isn't loading properly, maybe your WiFi is the problem." src="images/tpot renders0020.png" />
+
 Link no link sorry!
 
 German improved loanword support
